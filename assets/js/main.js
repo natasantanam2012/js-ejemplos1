@@ -13,7 +13,7 @@ let saludo = "hola"
 const pi = 3.141516
 
 
-//este console.log malda al navegador lo que le pasemos
+//este console.log manda al navegador lo que le pasemos
 console.log(nombre)
 
 
@@ -56,12 +56,77 @@ console.log(a / b);
 //modulo
 console.log(a % b);
 
-
   
-let pepito = document.getElementById("h1");
+//operadores de comparacion
 
-pepito.textContent = "holaaa"
-pepito.style.color = "green"
-pepito.style.fontSize = "400px"
+console.log(5 < 3) // simbolo de menor que <
+console.log(3 > 5) // simbolo de mayor que >
+console.log(5 == 5) // simbolo de igualdad ==
 
-pepito.addEventListener
+
+//condicionales
+
+let nota = 7;
+//condicion
+if (nota >= 4) {
+    console.log("aprobado")
+} else {
+    console.log("repitio!! F "); 
+}
+    
+//funciones
+
+function saludar(nombre) {
+    console.log("hola "+ nombre)
+}
+
+saludar("Nataly")
+saludar("Catalina")
+saludar("Robert")
+saludar("Jeraldine")
+saludar("Miguel")
+saludar("Oriana")
+
+function Mayor(edad) {
+    if (edad >= 18){
+        console.log("puede ver el contenido")
+    } else {
+        console.log("menor de edad no puede ver el contenido!!")
+    }
+}
+
+Mayor(23);
+
+
+
+function minusAmayus(texto){
+    console.log(texto.toUpperCase())
+}
+
+minusAmayus("hola")
+
+
+
+let pepito = document.getElementById("pepito");
+
+
+
+pepito.addEventListener("mouseover", function(){
+    pepito.style.color = "green"
+});
+
+
+let boton = document.getElementById("boton");
+let botonsubiendo = document.getElementById("botonsubiendo");
+
+
+boton.addEventListener("click", function(){
+    document.getElementById("seccion2").scrollIntoView({
+        behavior: "smooth"
+    })
+})
+botonsubiendo.addEventListener("click", function(){
+    document.getElementById("seccion1").scrollIntoView({
+        behavior: "smooth"
+    })
+})
